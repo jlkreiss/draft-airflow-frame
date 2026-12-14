@@ -3,7 +3,7 @@
 **L’air passe-t-il vraiment par cette fenêtre, ou est-ce la vitre qui trompe le capteur ?**  
 *Can a small ultrasonic bench tell a real draft from an echo?*
 
-Un projet du **TRM Open Hardware Studio**, par [The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer). Nous publions aussi les cas où nos instruments se trompent, pour que d’autres puissent refaire l’essai et améliorer le montage.
+Un projet du **TRM Open Hardware Studio**, par [The Rebel Marketer](https://therebelmarketer.jlkreiss.com). Nous publions aussi les cas où nos instruments se trompent, pour que d’autres puissent refaire l’essai et améliorer le montage.
 
 ![Schéma de principe : deux transducteurs à 30 cm, trajet direct et réflexion sur la vitre](bench.svg)
 
@@ -32,4 +32,4 @@ python3 simulate.py > sweep-synthetic.csv
 
 [Plans et schéma du banc : CERN-OHL-S-2.0](LICENSE-CERN-OHL-S-2.0.txt) · [Documentation et données synthétiques : CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0.txt) · [Code et tests : MIT](LICENSE-MIT.txt)
 
-Du même studio : [Boussole à vibrations](https://github.com/jlkreiss/vibration-compass) · [Compteur de soleil](https://github.com/jlkreiss/sunshine-logger). [Découvrir TRM](https://therebelmarketer00.wixsite.com/the-rebel-marketer).
+Du même studio : [Boussole à vibrations](https://github.com/jlkreiss/vibration-compass) · [Compteur de soleil](https://github.com/jlkreiss/sunshine-logger). [Découvrir TRM](https://therebelmarketer.jlkreiss.com).
