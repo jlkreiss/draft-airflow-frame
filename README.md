@@ -1,35 +1,34 @@
-# Cadre à courants d’air · Draft Airflow Frame
+# Draft Airflow Frame · Cadre à courants d’air
 
-**L’air passe-t-il vraiment par cette fenêtre, ou est-ce la vitre qui trompe le capteur ?**  
-*Can a small ultrasonic bench tell a real draft from an echo?*
+[Lire en français](README.fr.md)
 
-Un projet du **TRM Open Hardware Studio**, par [The Rebel Marketer](https://therebelmarketer.jlkreiss.com). Nous publions aussi les cas où nos instruments se trompent, pour que d’autres puissent refaire l’essai et améliorer le montage.
+**Can an ultrasonic bench tell a real draft from an echo off the window?**
 
-![Schéma de principe : deux transducteurs à 30 cm, trajet direct et réflexion sur la vitre](bench.svg)
+A **TRM Open Hardware Studio** project from [The Rebel Marketer](https://therebelmarketer.jlkreiss.com). We publish cases where the instrument gets it wrong so others can reproduce the test and improve the design.
 
-> **Dossier expérimental v0.1.** Schéma de raccordement et simulation reproductible. Aucun prototype ni essai sur matériel. Ce n’est pas un détecteur de fuite validé.
+![Two transducers, 30 cm apart: the direct path and a reflection off the window](bench.svg)
 
-## Le résultat qui change la conception
+> **Experimental v0.1 package.** Single-axis wiring and a reproducible simulation. No physical prototype or hardware test. This is not a validated leak detector.
 
-Sur un trajet de 30 cm, un courant de 10 cm/s produit environ **0,51 µs** d’écart entre les deux sens. Dans le modèle, à **1 cm d’une paroi**, un écho peut imiter cet écart alors que l’air est immobile. Trois fréquences peuvent se tromper ensemble. Nous publions le contre-exemple et un protocole pour le mettre à l’épreuve.
+## The finding that changes the design
 
-| Dans le dépôt | À quoi ça sert |
+Across a 30 cm path, a flow of 10 cm/s changes the difference between ultrasound travel times in opposite directions by about **0.51 µs**. In the single-reflection model, **1 cm from a surface**, an echo can mimic that difference in still air. All three frequencies can be fooled together. The counterexample and protocol are included so it can be tested independently. The simulation neither validates the electronics nor establishes that a draft comes from a leaking seal.
+
+| In this repository | What it is for |
 |---|---|
-| [Plan de banc et protocole](BENCH.md) | Refaire l’essai avec des transducteurs et un oscilloscope |
-| [Simulation](simulate.py) et [882 résultats](sweep-synthetic.csv) | Vérifier les faux courants, les erreurs de sens et les cas indéterminés |
-| [Cinq tests logiciels](test_simulate.py) | Retrouver les résultats de référence à chaque modification |
+| [Bench design and protocol](BENCH.md) | Repeat the experiment with transducers and an oscilloscope |
+| [Simulation](simulate.py) and [882 results](sweep-synthetic.csv) | Check false drafts, wrong directions and indeterminate results |
+| [Five software tests](test_simulate.py) | Check the reference results after each change |
 
-Reproduire la simulation (Python 3, aucune dépendance externe) :
+Reproduce the simulation (Python 3, no external dependencies):
 
 ```sh
 python3 -m unittest -v
 python3 simulate.py > sweep-synthetic.csv
 ```
 
-**EN.** An open, single-axis research bench to investigate weak indoor drafts. It compares ultrasound travelling both ways between two transducers. The reproducible single-reflection model exposes false positives near a surface; it neither validates the electronics nor establishes that a draft comes from a leaking seal. An independent bench measurement is the next step.
-
 ## Licences
 
-[Plans et schéma du banc : CERN-OHL-S-2.0](LICENSE-CERN-OHL-S-2.0.txt) · [Documentation et données synthétiques : CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0.txt) · [Code et tests : MIT](LICENSE-MIT.txt)
+[Bench design and schematic: CERN-OHL-S-2.0](LICENSE-CERN-OHL-S-2.0.txt) · [Documentation and synthetic data: CC BY-SA 4.0](LICENSE-CC-BY-SA-4.0.txt) · [Code and tests: MIT](LICENSE-MIT.txt)
 
-Du même studio : [Boussole à vibrations](https://github.com/jlkreiss/vibration-compass) · [Compteur de soleil](https://github.com/jlkreiss/sunshine-logger). [Découvrir TRM](https://therebelmarketer.jlkreiss.com).
+Also from the Studio: [Vibration Compass](https://github.com/jlkreiss/vibration-compass) · [Sunshine Logger](https://github.com/jlkreiss/sunshine-logger). [Explore TRM](https://therebelmarketer.jlkreiss.com).
