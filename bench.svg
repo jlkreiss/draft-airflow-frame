@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="title desc">
+<title id="title">Draft Airflow Frame — schematic</title><desc id="desc">The direct 30-centimeter route between transducers and a longer reflection from a parallel wall.</desc>
+<rect width="900" height="270" rx="26" fill="#121b2c"/>
+<text x="44" y="52" font-family="system-ui,sans-serif" font-size="26" font-weight="700" fill="#fff">CADRE À COURANTS D’AIR</text>
+<text x="44" y="82" font-family="system-ui,sans-serif" font-size="15" fill="#9eb3ce">TRM OPEN HARDWARE STUDIO · ONE-AXIS BENCH · NOT PROTOTYPED</text>
+<line x1="140" y1="150" x2="760" y2="150" stroke="#81ead0" stroke-width="4"/>
+<path d="M140 150L450 225L760 150" stroke="#ffbf7e" stroke-width="4" stroke-dasharray="10 9" fill="none"/>
+<line x1="110" y1="225" x2="790" y2="225" stroke="#738ba7" stroke-width="2"/>
+<circle cx="140" cy="150" r="20" fill="#81ead0"/><circle cx="760" cy="150" r="20" fill="#81ead0"/>
+<text x="140" y="156" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle" fill="#121b2c">A</text>
+<text x="760" y="156" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle" fill="#121b2c">B</text>
+<text x="450" y="134" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle" fill="#81ead0">30 cm · trajet direct / direct path</text>
+<text x="450" y="252" font-family="system-ui,sans-serif" font-size="16" text-anchor="middle" fill="#ffbf7e">paroi et écho / wall and reflection · not to scale</text>
+</svg>
